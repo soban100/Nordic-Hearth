@@ -1,0 +1,88 @@
+// Static gallery images with English and Finnish captions.
+
+export const galleryImages = [
+  {
+    id: 'g1',
+    img: 'https://images.pexels.com/photos/8351667/pexels-photo-8351667.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    alt: 'Warm wooden restaurant interior with a stone fireplace',
+    caption: 'The dining room and hearth',
+    captionFi: 'Ruokasali ja takka',
+  },
+  {
+    id: 'g2',
+    img: 'https://images.pexels.com/photos/31970869/pexels-photo-31970869.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Elegant dining area with a cozy fireplace',
+    caption: 'Candlelit evenings by the fireplace',
+    captionFi: 'Kynttiläiltoja takan äärellä',
+  },
+  {
+    id: 'g3',
+    img: 'https://images.pexels.com/photos/4253300/pexels-photo-4253300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Two chefs cooking in a contemporary open kitchen',
+    caption: 'Our chefs at the open kitchen',
+    captionFi: 'Keittäjämme avoimessa keittiössä',
+  },
+  {
+    id: 'g4',
+    img: 'https://images.pexels.com/photos/34307855/pexels-photo-34307855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Buffet setting with smoked salmon, fruit and cheese platters',
+    caption: 'The buffet table, ready to share',
+    captionFi: 'Noutopöytä valmiina jaettavaksi',
+  },
+  {
+    id: 'g5',
+    img: 'https://images.pexels.com/photos/3655916/pexels-photo-3655916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Grilled salmon with quinoa, herbs and vibrant sauce',
+    caption: 'Hearth-grilled salmon',
+    captionFi: 'Hiiligrillattu lohi',
+  },
+  {
+    id: 'g6',
+    img: 'https://images.pexels.com/photos/20535806/pexels-photo-20535806.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Creamy mushroom soup with crispy croutons',
+    caption: 'Forest mushroom soup',
+    captionFi: 'Metsäsienikeitto',
+  },
+  {
+    id: 'g7',
+    img: 'https://images.pexels.com/photos/5395180/pexels-photo-5395180.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Beef tenderloin served with roasted pepper',
+    caption: 'Birch-smoked beef tenderloin',
+    captionFi: 'Koivusavustettu häränfilee',
+  },
+  {
+    id: 'g8',
+    img: 'https://images.pexels.com/photos/3301907/pexels-photo-3301907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Panna cotta dessert with fresh berries and mint',
+    caption: 'Cloudberry panna cotta',
+    captionFi: 'Hilla-marjapanna cotta',
+  },
+  {
+    id: 'g9',
+    img: 'https://images.pexels.com/photos/16859959/pexels-photo-16859959.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Colorful craft cocktails at a bar',
+    caption: 'Glögi spritz at the bar',
+    captionFi: 'Glögi spritz baarissa',
+  },
+  {
+    id: 'g10',
+    img: 'https://images.pexels.com/photos/38431251/pexels-photo-38431251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Elegant gourmet dessert with edible flowers',
+    caption: 'Burnt honey cheesecake',
+    captionFi: 'Poltettu hunajajuustokakku',
+  },
+  {
+    id: 'g11',
+    img: 'https://images.pexels.com/photos/1327393/pexels-photo-1327393.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Gourmet meal elegantly plated with vegetables and sauce',
+    caption: 'Root vegetable Wellington',
+    captionFi: 'Juureswellington',
+  },
+  {
+    id: 'g12',
+    img: 'https://images.pexels.com/photos/7627408/pexels-photo-7627408.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    alt: 'Sliced meat dish with sauce and sides on a wooden table',
+    caption: 'Reindeer and lingonberry',
+    captionFi: 'Poro ja puolukka',
+  },
+];
